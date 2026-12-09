@@ -8,10 +8,12 @@ A simple Ruby program that asks the user for two integers, adds them together, a
 Example
 
 Enter an integer
+
 5
 
 
 Enter an integer
+
 12
 
 
