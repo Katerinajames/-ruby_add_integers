@@ -9,6 +9,10 @@ Example
 
 Enter an integer
 5
+
+
 Enter an integer
 12
+
+
 Our sum is 17
